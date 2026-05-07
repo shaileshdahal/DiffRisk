@@ -1,0 +1,13 @@
+# Python bytecode
+__pycache__/
+*.py[cod]
+
+# Trained model checkpoints and training logs
+export/
+
+# Preprocessed data (excluded due to size; MIMIC-III also under PhysioNet DUA)
+*.pkl
+
+# OS / editor noise
+.DS_Store
+*.swp
