@@ -2,8 +2,6 @@
 
 **DiffRisk: Diffusion Representation Learning with Informative Missingness for Improved Health Risk Prediction**
 
-Anonymous submission — NeurIPS 2025.
-
 This repository provides the training pipeline for five clinical prediction tasks:
 
 | Task | Type |
