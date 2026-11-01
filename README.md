@@ -2,6 +2,8 @@
 
 **DiffRisk: Diffusion Representation Learning with Informative Missingness for Improved Health Risk Prediction**
 
+Thia is the official repository of NeurIPS 2026 accepted paper on DiffRisk. 
+
 This repository provides the training pipeline for five clinical prediction tasks:
 
 | Task | Type |
