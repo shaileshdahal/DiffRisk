@@ -4,8 +4,6 @@ This is the official repository of the NeurIPS 2026 accepted paper:
 
 **[DiffRisk: Diffusion Representation Learning with Informative Missingness for Health Risk Prediction](https://openreview.net/pdf?id=Ys3sg1XgsA)**
 
-[[Paper]](https://openreview.net/pdf?id=Ys3sg1XgsA)
-
 This repository provides the training pipeline for five clinical prediction tasks:
 
 | Task | Type |
